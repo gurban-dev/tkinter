@@ -1,0 +1,41 @@
+Objectives:
+Learn about Tkinter's three layout/geometry managers:
+.pack(), .grid(), and .place()
+
+Understand differences and use cases.
+
+.pack()
+Packs widgets top to bottom (default) or left to right.
+
+Simple to use for straightforward layouts.
+
+The downside or minus is that you have less control over
+the exact positioning of widgets.
+
+.grid()
+Places widgets in a table-like grid using rows and columns.
+
+The upside or plus is that you have more control for complex
+layouts.
+
+You specify the row and column for each widget.
+
+.place()
+Places widgets at explicit coordinates (x, y) inside
+the window.
+
+Offers precise positioning.
+
+Less flexible for responsive designs.
+
+
+Use cases for each layout manager:
+
+pack()
+Simple vertical or horizontal stacking.
+
+grid()
+Forms layouts with rows and columns.
+
+place()
+Precise pixel-level placement	
